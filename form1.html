@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search Box</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        background:#f4f4f4;
+    }
+
+    .search-container{
+        width:400px;
+    }
+
+    .search-form{
+        display:flex;
+        gap:10px;
+    }
+
+    .search-input{
+        flex:1;
+        padding:12px;
+        border:1px solid #ccc;
+        border-radius:6px;
+        font-size:16px;
+    }
+
+    .search-btn{
+        padding:12px 20px;
+        background:#007bff;
+        color:white;
+        border:none;
+        border-radius:6px;
+        cursor:pointer;
+    }
+
+    .search-btn:hover{
+        background:#0056b3;
+    }
+</style>
+</head>
+<body>
+
+<div class="search-container">
+    <form
+        class="search-form"
+        action="https://formspree.io/f/mlgkryep"
+        method="POST"
+    >
+        <input
+            type="text"
+            name="Search Query"
+            class="search-input"
+            placeholder="Search anything..."
+            required
+        >
+
+        <!-- FormSubmit options -->
+        <input type="hidden" name="_subject" value="New Search Query Received">
+        <input type="hidden" name="_captcha" value="false">
+
+        <button type="submit" class="search-btn">
+            Search
+        </button>
+    </form>
+</div>
+
+</body>
+</html>
